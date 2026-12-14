@@ -80,7 +80,6 @@ a.gp-badge:hover { transform: translateY(-2px); }
 .gp-badge img { height: 86px; width: auto; max-width: none; margin: -14px; }
 .gp-badge.tr img { height: 76px; margin: -9px 0; }
 .store { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 6px; }
-.store-soon { font-weight: 800; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--brand-dark); background: #efeaff; border-radius: 999px; padding: 6px 12px; }
 .btn-light { color: var(--ink); background: #fff; box-shadow: 0 5px 0 var(--line), 0 10px 22px rgba(43, 33, 64, .10); }
 
 
@@ -177,7 +176,7 @@ main.doc li { margin: 4px 0; }
   .slide-txt > * { max-width: 520px; }
   .game-logo { width: 190px; margin: -110px auto 4px; }
   .slide .actions { justify-content: center; }
-  .slider-badge { top: 12px; right: 12px; font-size: .72rem; padding: 4px 10px; }
+  .slider-badge { display: none; }   /* telefonda Ella'nin topuzunu kapatiyordu; hemen altta Google Play rozeti var */
   .arrow { top: 34%; width: 40px; height: 40px; font-size: 1.6rem; }
   .dots { bottom: 16px; }
 }
