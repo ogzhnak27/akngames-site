@@ -56,6 +56,14 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.12; m
 .game-logo { width: min(250px, 60%); height: auto; margin: 0 0 8px -6px; filter: drop-shadow(0 10px 16px rgba(21, 18, 43, .18)); }
 .slide h1 { font-size: clamp(1.8rem, 3.2vw, 2.7rem); margin: 0 0 10px; text-wrap: balance; }
 .slide p { color: var(--muted); font-size: 1.12rem; margin: 0 0 24px; }
+/* Nitro Nightfall slaydi: koyu gece zemini, beyaz yazi */
+.slide.koyu { background: #070a20; color: #fff; }
+.slide.koyu::after { background: linear-gradient(90deg, rgba(7, 10, 32, .92) 0%, rgba(7, 10, 32, .70) 26%, rgba(7, 10, 32, 0) 48%); }
+.slide.koyu p { color: #d5d8f2; }
+.slide.koyu h1 { font-size: clamp(1.6rem, 2.5vw, 2.1rem); }
+@media (min-width: 761px) { .slide.koyu .slide-txt > p { max-width: 350px; } }
+@media (min-width: 761px) and (max-width: 1240px) { .slide-txt { padding-left: 76px; } }   /* tablet: sol ok yazinin ustune binmesin */
+.slide.koyu .game-logo { width: min(330px, 70%); margin-bottom: 16px; }
 .slider-badge { position: absolute; z-index: 5; top: 22px; right: 26px; margin: 0; }
 .arrow { position: absolute; z-index: 5; top: 50%; transform: translateY(-50%); width: 48px; height: 48px; border: 0; border-radius: 50%;
   background: rgba(255, 255, 255, .85); color: var(--ink); font-size: 2rem; line-height: 1; cursor: pointer; box-shadow: var(--shadow); }
@@ -116,6 +124,8 @@ section.block { padding: 88px 0; }
 .feature .pic.pair .g { right: 8%; height: 182px; }
 .feature .pic.hero { padding: 0; overflow: hidden; display: block; }
 .feature .pic.hero img { width: 100%; height: 100%; max-height: none; object-fit: cover; object-position: 50% 22%; }
+.game.ikinci { margin-top: 64px; }
+.game[id] { scroll-margin-top: 96px; }
 .shots-head { margin-top: 44px; text-align: center; }
 .shots-head h3 { font-size: 1.6rem; }
 .shots { display: flex; gap: 16px; overflow-x: auto; padding: 18px 4px 14px; scroll-snap-type: x mandatory; justify-content: safe center; }
@@ -176,6 +186,9 @@ main.doc li { margin: 4px 0; }
   .slide-txt > * { max-width: 520px; }
   .game-logo { width: 190px; margin: -110px auto 4px; }
   .slide .actions { justify-content: center; }
+  .slide.koyu .slide-txt { background: #070a20; }
+  .slide.koyu > img { object-position: 90% 50%; }
+  .slide.koyu .game-logo { width: 240px; margin: -46px auto 10px; }
   .slider-badge { display: none; }   /* telefonda Ella'nin topuzunu kapatiyordu; hemen altta Google Play rozeti var */
   .arrow { top: 34%; width: 40px; height: 40px; font-size: 1.6rem; }
   .dots { bottom: 16px; }
